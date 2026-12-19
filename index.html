@@ -1,0 +1,13 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SpringIce 图床</title>
+<style>body{font-family:system-ui,sans-serif;margin:2rem;background:#0b1220;color:#e6f2fb}img{max-width:220px;border-radius:8px}.grid{display:flex;flex-wrap:wrap;gap:12px}</style>
+</head><body><h1>SpringIce 图床</h1><p id="n">加载清单…</p><div class="grid" id="g"></div>
+<script>
+fetch("/manifest.json").then(r=>r.json()).then(m=>{
+ const imgs=(m.images||[]).filter(i=>!i.deleted);
+ document.getElementById("n").textContent=imgs.length+" 张图片";
+ document.getElementById("g").innerHTML=imgs.map(i=>`<figure><img src="/media/${i.file}" alt="${i.alt||""}" loading="lazy"><figcaption>${i.alt||i.file}</figcaption></figure>`).join("");
+}).catch(()=>document.getElementById("n").textContent="清单加载失败");
+</script></body></html>
