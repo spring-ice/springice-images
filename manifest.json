@@ -1,18 +1,4 @@
 {
   "version": 1,
-  "images": [
-    {
-      "hash": "a638a58b492566be",
-      "file": "2026/12/a638a58b492566be.png",
-      "originalName": "springice-test.png",
-      "alt": "springice-test",
-      "width": 800,
-      "height": 450,
-      "size": 2114,
-      "mime": "image/png",
-      "variants": [],
-      "uploaded": "2026-12-19T18:28:27.051743+08:00",
-      "deleted": null
-    }
-  ]
+  "images": []
 }
